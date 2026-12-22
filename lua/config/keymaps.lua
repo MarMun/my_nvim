@@ -14,6 +14,7 @@ vim.keymap.set("t", "tt", "<C-\\><C-n>", { desc = "Exit terminal mode" })
 
 -- open pi in vertical terminal split
 vim.keymap.set("n", "<leader>hh", ":vsplit | term pi<CR>i", { desc = "Open pi in vertical terminal" })
+vim.keymap.set("t", "hh", "<C-\\><C-n>", { desc = "Exit terminal mode" })
 
 -- open message history horizontal split
 vim.keymap.set("n", "<leader>mm", ":Noice history<CR>", { desc = "Notify history" })

@@ -15,10 +15,6 @@ require("lazy").setup({
     -- EXTRAS
     -- Rust
     { import = "lazyvim.plugins.extras.lang.rust" },
-    -- Java
-    { import = "lazyvim.plugins.extras.lang.java" },
-    -- Kotlin
-    { import = "lazyvim.plugins.extras.lang.kotlin" },
     -- Typescript
     { import = "lazyvim.plugins.extras.lang.typescript" },
     -- JSON

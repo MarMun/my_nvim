@@ -7,8 +7,6 @@ return {
         "tsserver", -- correct name (was "ts_ls" → wrong!)
         "eslint",
         "volar",
-        "jdtls",
-        "kotlin_language_server",
       },
     },
   },
@@ -46,20 +44,6 @@ return {
         end,
       })
 
-      -- Kotlin
-      lspconfig.kotlin_language_server.setup({
-        on_attach = function(client, _)
-          -- Work around kotlin-language-server crash on document highlights
-          client.server_capabilities.documentHighlightProvider = false
-        end,
-        settings = {
-          kotlin = {
-            formatting = {
-              formatter = "ktlint",
-            },
-          },
-        },
-      })
     end,
   },
 }
